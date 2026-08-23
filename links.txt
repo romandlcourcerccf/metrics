@@ -1,0 +1,7 @@
+https://www.geeksforgeeks.org/python/data-visualization-different-charts-python/
+
+
+https://medium.com/@ajirafli30/a-practical-comparison-between-mse-loss-and-cauchy-loss-in-linear-regression-with-noisy-data-60943047f76a
+
+https://colab.research.google.com/drive/1_re0f4mLWRCvwAYE4CHYi4SkWNgjSz7H?usp=sharing
+
